@@ -1,14 +1,13 @@
 class AniTui < Formula
   desc "TUI for anime streaming"
   homepage "https://github.com/silent9669/ani-tui"
-  url "https://github.com/silent9669/ani-tui/archive/refs/tags/v3.9.0.tar.gz"
-  sha256 "424963be8c361b3567ee879efe3f2d5c1beed65296737eb67e98624c67eb1d08"
+  url "https://github.com/silent9669/ani-tui/archive/refs/tags/v4.0.0.tar.gz"
+  sha256 "0b39685c55a2ee3fde08f7d972d66b008e8c8ecb9774492454b1900a282b130c"
   license "MIT"
-  head "https://github.com/silent9669/ani-tui.git", branch: "main"
+  head "https://github.com/silent9669/ani-tui.git", branch: "master"
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
-  depends_on "chafa"
   depends_on "mpv"
 
   on_linux do
