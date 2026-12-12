@@ -1,8 +1,8 @@
 class AniTui < Formula
   desc "TUI for anime streaming"
   homepage "https://github.com/silent9669/ani-tui"
-  url "https://github.com/silent9669/ani-tui/archive/refs/tags/v4.1.0.tar.gz"
-  sha256 "ffec57b50a73429827268afdc1d2c93354a1bb6c7639874413a84848be214469"
+  url "https://github.com/silent9669/ani-tui/archive/refs/tags/v4.1.1.tar.gz"
+  sha256 "497925f04b13f8efd2f6f65a788e871dc40402bda4e9af084b88bd8ee36cba79"
   license "MIT"
   head "https://github.com/silent9669/ani-tui.git", branch: "master"
 
